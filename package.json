@@ -1,7 +1,10 @@
 {
-  "name": "claude-server",
+  "name": "@iflow-mcp/claude-server",
   "version": "0.1.0",
   "type": "module",
+  "bin": {
+    "claude-server": "build/index.js"
+  },
   "scripts": {
     "build": "tsc && node -e \"require('fs').chmodSync('build/index.js', '755')\""
   },
